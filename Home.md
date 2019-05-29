@@ -13,7 +13,7 @@ A transition that change machine from a state to another.
 A base implementation of a state machine.
 ### MachineEvent
 A base event. This implementation provides a basic conversion from/to string to perform a simple use of basic events and give possible extend events with parameters.
-### State
+### MachineState
 Basic state to manage data in the life cicle.
 ### Transition
 Basic transition.
